@@ -13,9 +13,13 @@ HTML · CSS · JavaScript · Bootstrap · React · Vue · Angular · Git & GitHu
 TypeScript · Supabase · AI-assisted development (Lovable)
 
 ## Projects
-| https://github.com/anjacanadi/Vue-To-Do-App - Vue To Do App | Task manager with priorities, status filters and task completion | Vue 3, Vue CLI |
-| https://github.com/anjacanadi/Angular-Beauty-Salon - Beauty Salon Booking | Appointment booking app for a beauty salon with available and booked terms | Angular |
-| https://cutflow-deadline-desk.lovable.app/dashboard - CutBoard | Project tracker with authentication and a database | React, Lovable, Supabase |
+| Project | Description | Tech |
+|---|---|---|
+| [Vue To Do App](https://github.com/anjacanadi/Vue-To-Do-App) | Task manager with priorities, status filters and task completion | Vue 3, Vue CLI |
+| [Beauty Salon Booking](https://github.com/anjacanadi/Angular-Beauty-Salon) | Appointment booking app for a beauty salon with available and booked terms | Angular |
+| [CutBoard](https://cutflow-deadline-desk.lovable.app) | Project tracker with authentication and a database | React, Lovable, Supabase |
+
+## 🌱 Currently working on
 
 ## Currently working on
 - Finishing my frontend development program

@@ -19,8 +19,6 @@ TypeScript · Supabase · AI-assisted development (Lovable)
 | [Beauty Salon Booking](https://github.com/anjacanadi/Angular-Beauty-Salon) | Appointment booking app for a beauty salon with available and booked terms | Angular |
 | [CutBoard](https://cutflow-deadline-desk.lovable.app) | Project tracker with authentication and a database | React, Lovable, Supabase |
 
-## 🌱 Currently working on
-
 ## Currently working on
 - Finishing my frontend development program
 - Building small projects to grow my portfolio
